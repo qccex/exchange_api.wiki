@@ -1,0 +1,18 @@
+# Acquire Market List
+* Request description: Acquire real-time market data
+* Request type: GET
+* Signature required: No
+* Request Url:https://api.qccex.io/public/markets
+* Example:
+``````
+# Request
+GET https://api.qccex.io/public/markets
+# Response
+{
+    "status": 0,
+    "data": [
+        "BTCUSDT",
+        "ETHUSDT"
+    ]
+}
+``````
