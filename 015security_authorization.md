@@ -1,15 +1,15 @@
 # API Invocation Instruction
 1. All requests based on the Https protocol should set the request header information Content-Type as:'application/json’.
 1. All input and output data are in JSON format.
-1. Visit Root URL: https://api.bddfinex.com
+1. Visit Root URL: https://api.qccex.io
 1. Signature is required for Account API and Order API related interfaces. The signature data is placed in the authorization header of the HTTP header and authorization is the signature result string. No signature is required for market API related interfaces.
 1. Request submission frequency: 20 times per second per IP (for Order and Account API); no limit on Market API
 ## Acquire apikey/apisecret
-Sign in to Bdd before invoking API and get Acquire apikey/apisecret in Account > Setting -> Api.
+Sign in to QCC before invoking API and get Acquire apikey/apisecret in Account > Setting -> Api.
 > apikey: To mark identity of API invoker<br/>
 > apisecret: Key to sign the request parameters<br/>
 
-**Note: apikey/apisecretis equivalent to your account/password. For your asset security, please keep it safe and change it regularly. Once lost, please sign in to Bdd for reset.**
+**Note: apikey/apisecretis equivalent to your account/password. For your asset security, please keep it safe and change it regularly. Once lost, please sign in to QCC for reset.**
 
 ## Generate String To Sign
 Request parameters should include apikey and all parameters need to be signed.<br/><br/>
