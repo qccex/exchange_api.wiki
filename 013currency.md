@@ -2,7 +2,7 @@
 * Request description: Acquire real-time currencies
 * Request type: GET
 * Signature required: No
-* Request Url:https://api.qccex.io/public/currencies
+* Request Url:https://api.qcc977.com/public/currencies
 * Example:
 ``````
 # Request
