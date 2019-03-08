@@ -2,7 +2,7 @@
 * Request description: Acquire buy/sell statistics，return up to 20
 * Request type: GET
 * Signature required: No
-* Request Url: https://api.api.qccex.io/market/depth
+* Request Url: https://api.qcc977.com/market/depth
 * Request parameter:
 <table>
 <thead>
