@@ -70,7 +70,7 @@
 * Example:
 ``````
 # Request
-GET https://api.api.qccex.io/market/deals?market=ETHUSDT&limit=20
+GET https://api.qcc977.com/market/deals?market=ETHUSDT&limit=20
 # Response
 {
   "status": 0,
