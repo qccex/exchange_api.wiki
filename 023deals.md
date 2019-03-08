@@ -2,7 +2,7 @@
 * Request description: Acquire latest transaction data，return up to 1000
 * Request type: GET
 * Signature required: No
-* Request Url: https://api.api.qccex.io/market/deals
+* Request Url: https://api.api.qcc977.com/market/deals
 * Request parameter:
 <table>
 <thead>
