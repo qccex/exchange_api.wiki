@@ -79,7 +79,7 @@
 * Example:
 ````````
 # Request
-GET https://api.qccex.io/market/ticker?market=BTCUSDT
+GET https://api.qcc977.com/market/ticker?market=BTCUSDT
 # Response
 {
   "status": 0,
