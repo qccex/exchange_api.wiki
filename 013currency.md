@@ -6,7 +6,7 @@
 * Example:
 ``````
 # Request
-GET https://api.qccex.io/public/currencies
+GET https://api.qcc977.com/public/currencies
 # Response
 {
     "status": 0,
