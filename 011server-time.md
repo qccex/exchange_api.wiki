@@ -2,7 +2,7 @@
 * Request description: get server time
 * Request type: GET
 * Signature required: No
-* Request Url:https://api.qccex.io/public/server-time
+* Request Url:https://api.qcc977.com/public/server-time
 * Example:
 
 ````
