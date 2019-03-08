@@ -80,7 +80,7 @@
 * Example:
 ````````
 # Request
-GET https://api.api.qccex.io/market/depth?market=ETHUSDT&level=20&merge=0.01
+GET https://api.qcc977.com/market/depth?market=ETHUSDT&level=20&merge=0.01
 # Response
 {
   "code": 0,
