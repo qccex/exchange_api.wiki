@@ -2,7 +2,7 @@
 * Request description: Acquire real-time market data
 * Request type: GET
 * Signature required: No
-* Request Url:https://api.qccex.io/public/markets
+* Request Url:https://api.qcc977.com/public/markets
 * Example:
 ``````
 # Request
