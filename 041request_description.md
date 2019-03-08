@@ -1,5 +1,5 @@
 # Invocation Instruction
-* Link address for WebSocket: wss://socket.qccex.io
+* Link address for WebSocket: wss://socket.qcc977.com
 * API usage is based on plans in Websocket Protocol [JSON RPC](https://www.jsonrpc.org/specification_v1). Previous subscription will be cancelled if repeated subscription is made for data of the same kind.
 * Not support mulit-market in websocket subscription.
 
