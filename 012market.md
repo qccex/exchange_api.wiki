@@ -2,11 +2,11 @@
 * Request description: Acquire real-time market data
 * Request type: GET
 * Signature required: No
-* Request Url:https://api.qcc977.com/public/markets
+* Request Url:https://api.mscc.io/public/markets
 * Example:
 ``````
 # Request
-GET https://api.qcc977.com/public/markets
+GET https://api.mscc.io/public/markets
 # Response
 {
     "status": 0,
