@@ -1,7 +1,7 @@
 # API Invocation Instruction
 1. All requests based on the Https protocol should set the request header information Content-Type as:'application/json’.
 1. All input and output data are in JSON format.
-1. Visit Root URL: https://api.qcc977.com
+1. Visit Root URL: https://api.mscc.io
 1. Signature is required for Account API and Order API related interfaces. The signature data is placed in the authorization header of the HTTP header and authorization is the signature result string. No signature is required for market API related interfaces.
 1. Request submission frequency: 20 times per second per IP (for Order and Account API); no limit on Market API
 ## Acquire apikey/apisecret
