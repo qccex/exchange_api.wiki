@@ -2,7 +2,7 @@
 * Request description: Acquire real-time market data
 * Request type: GET
 * Signature required: No
-* Request Url: https://api.qcc977.com/market/ticker?market=BTCUSDT
+* Request Url: https://api.mscc.io/market/ticker?market=BTCUSDT
 * Request parameter:
 <table>
 <thead>
@@ -79,7 +79,7 @@
 * Example:
 ````````
 # Request
-GET https://api.qcc977.com/market/ticker?market=BTCUSDT
+GET https://api.mscc.io/market/ticker?market=BTCUSDT
 # Response
 {
   "status": 0,
