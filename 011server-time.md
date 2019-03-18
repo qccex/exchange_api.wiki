@@ -2,12 +2,12 @@
 * Request description: get server time
 * Request type: GET
 * Signature required: No
-* Request Url:https://api.qcc977.com/public/server-time
+* Request Url:https://api.mscc.io/public/server-time
 * Example:
 
 ````
 #Request
-GET https://api.qccex.io/public/server-time
+GET https://api.mscc.io/public/server-time
 #Response
 {
     "status": 0,
