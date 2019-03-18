@@ -2,11 +2,11 @@
 * Request description: Acquire real-time currencies
 * Request type: GET
 * Signature required: No
-* Request Url:https://api.qcc977.com/public/currencies
+* Request Url:https://api.mscc.io/public/currencies
 * Example:
 ``````
 # Request
-GET https://api.qcc977.com/public/currencies
+GET https://api.mscc.io/public/currencies
 # Response
 {
     "status": 0,
