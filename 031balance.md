@@ -4,7 +4,7 @@
 * Signature required: Yes
 * Request Header:
   authorization:"xxxx"(32-digit capital letters, see generating method in <API invocation instruction>)
-* Request Url: https://api.qcc977.com/account/balance
+* Request Url: https://api.mscc.io/account/balance
 * Request parameter:
 <table>
 <thead>
@@ -54,7 +54,7 @@
 * Example:
 ````````
 # Request
-GET https://api.qcc977.com/account/balance?apikey=d9da98eace514a408460de2309c36174&time=1513746038
+GET https://api.mscc.io/account/balance?apikey=d9da98eace514a408460de2309c36174&time=1513746038
 # Response
 {
  "status": 0,
