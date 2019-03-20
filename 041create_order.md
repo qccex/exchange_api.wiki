@@ -4,7 +4,7 @@
 * Signature required: Yes
 * Request Header:
   authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
-* Request Url: https://api.qcc977.com/orders/create_order
+* Request Url: https://api.mscc.io/orders/create_order
 * Request parameter:
 <table>
 <thead>
@@ -148,7 +148,7 @@
 * Example:
 ``````````
 # Request
-GET https://api.qcc977.com/orders/create_order?apikey=d9da98eace514a408460de2309c36174&amount=1&price=32&side=buy&type=limit&market=ETHUSDT&time=1513746038
+GET https://api.mscc.io/orders/create_order?apikey=d9da98eace514a408460de2309c36174&amount=1&price=32&side=buy&type=limit&market=ETHUSDT&time=1513746038
 # Response
 {
   "status":0,
