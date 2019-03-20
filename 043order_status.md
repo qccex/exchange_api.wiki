@@ -4,7 +4,7 @@
 * Signature required: Yes
 * Request Header: 
   authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
-* Request Url: https://api.qcc977.com/orders/order_detail
+* Request Url: https://api.mscc.io/orders/order_detail
 * Request parameter:
 <table>
 <thead>
@@ -139,7 +139,7 @@ To guarantee server performance, all cancelled unexecuted orders will be deleted
 * Example:
 ````````
 # Request
-GET https://api.qcc977.com/orders/order_detail?apikey=d9da98eace514a408460de2309c36174&market=BTCUSDT&order_id=11&time=1513746038
+GET https://api.mscc.io/orders/order_detail?apikey=d9da98eace514a408460de2309c36174&market=BTCUSDT&order_id=11&time=1513746038
 
 # Response
 {
