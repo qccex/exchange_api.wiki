@@ -3,7 +3,7 @@
 * Request type: GET
 * Signature required: Yes
   Request Header: authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
-* Request Url: https://api.qcc977.com/orders/cancel
+* Request Url: https://api.mscc.io/orders/cancel
 * Request parameter:
 <table>
 <thead>
@@ -48,7 +48,7 @@
 * Example:
 ````````
 # Request
-Get https://api.qcc977.com/orders/cancel?order_id=249&market=ETHUSDT&tonce=1513746038&apikey=d9da98eace514a408460de2309c36174
+Get https://api.mscc.io/orders/cancel?order_id=249&market=ETHUSDT&tonce=1513746038&apikey=d9da98eace514a408460de2309c36174
 
 # Response
 {
