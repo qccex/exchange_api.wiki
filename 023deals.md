@@ -2,7 +2,7 @@
 * Request description: Acquire latest transaction data，return up to 1000
 * Request type: GET
 * Signature required: No
-* Request Url: https://api.api.qcc977.com/market/deals
+* Request Url: https://api.mscc.io/market/deals
 * Request parameter:
 <table>
 <thead>
@@ -70,7 +70,7 @@
 * Example:
 ``````
 # Request
-GET https://api.qcc977.com/market/deals?market=ETHUSDT&limit=20
+GET https://api.mscc.io/market/deals?market=ETHUSDT&limit=20
 # Response
 {
   "status": 0,
