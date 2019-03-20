@@ -2,7 +2,7 @@
 * Request description: Acquire buy/sell statistics，return up to 20
 * Request type: GET
 * Signature required: No
-* Request Url: https://api.qcc977.com/market/depth
+* Request Url: https://api.mscc.io/market/depth
 * Request parameter:
 <table>
 <thead>
@@ -80,7 +80,7 @@
 * Example:
 ````````
 # Request
-GET https://api.qcc977.com/market/depth?market=ETHUSDT&level=20&merge=0.01
+GET https://api.mscc.io/market/depth?market=ETHUSDT&level=20&merge=0.01
 # Response
 {
   "code": 0,
